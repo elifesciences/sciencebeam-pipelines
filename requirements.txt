@@ -1,4 +1,4 @@
-dicttoxml==1.7.4
+dicttoxml==1.7.16
 Flask==2.0.2
 Flask-Cors==3.0.10
 lxml==4.7.1
